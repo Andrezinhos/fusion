@@ -1,0 +1,10 @@
+{
+    "cflags": "-std=c++17 -Wall -O2",
+    "ldflags": "",
+    "name": "fusion",
+    "sources": [
+        "src\\Fusion.cpp",
+        "src\\JsonLoader.cpp",
+        "src\\main.cpp"
+    ]
+}

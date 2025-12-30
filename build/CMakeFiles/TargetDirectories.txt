@@ -1,0 +1,3 @@
+C:/Fusion/build/CMakeFiles/fusion.dir
+C:/Fusion/build/CMakeFiles/edit_cache.dir
+C:/Fusion/build/CMakeFiles/rebuild_cache.dir
