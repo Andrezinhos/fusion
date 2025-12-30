@@ -30,6 +30,10 @@ namespace fusion {
             << "    command = " << options_.cxx << " -Iheaders -c $in -o $out\n"
             << "    description = Compiling $out\n\n";
         
+        out << "rule cxx\n"
+            << "    command = " << options_.cxx << " -Iheaders -c $in -o $out\n"
+            << "    description = Compiling $out\n\n";
+        
         out << "rule link\n"
             << "    command = " << options_.ld << " $in -o $out\n"
             << "    description = Linking $out\n\n";

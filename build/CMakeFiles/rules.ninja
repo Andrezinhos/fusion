@@ -42,7 +42,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = C:\MinGW\bin\cmake.exe --regenerate-during-build -SC:\Fusion -BC:\Fusion\build
+  command = C:\MinGW\bin\cmake.exe --regenerate-during-build -SC:\Users\andre\fusion -BC:\Users\andre\fusion\build
   description = Re-running CMake...
   generator = 1
 

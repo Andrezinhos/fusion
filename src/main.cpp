@@ -29,6 +29,7 @@ int main(int argc, char* argv[]) {
     std::string nameSrc;
     std::string nameHeaders;
     fs::path FsonDir = ".Fson";
+    
 
     if (argc > 1) { 
         if (cmd == "create") {
@@ -46,8 +47,9 @@ int main(int argc, char* argv[]) {
             fs::create_directory(FsonDir / "build");
 
             std::vector<std::string> srcFiles;
-            for (auto& entry : fs::recursive_directory_iterator(nameSrc)) {
-                if (entry.is_regular_file() && entry.path().extension() == ".cpp") {
+            for (auto& entry : fs::recursive_directory_iterator(FsonDir / nameSrc)) {
+                auto ext = entry.path().extension();
+                if (entry.is_regular_file() && ext == ".cpp" || entry.is_regular_file() && ext == ".c") {
                     srcFiles.push_back(entry.path().string());
                 }
             }
@@ -55,7 +57,8 @@ int main(int argc, char* argv[]) {
             json j; 
             j["name"] = "fusion"; 
             j["sources"] = srcFiles;
-            j["cflags"] = "-std=c++17 -Wall -O2"; 
+            j["cflags_c"] = "-std=c11 -Wall -O2"; 
+            j["cflags_cxx"] = "-std=c++17 -Wall -O2"; 
             j["ldflags"] = "";
             std::ofstream f(FsonDir / "project.json");
             f << j.dump(4);
@@ -79,11 +82,12 @@ int main(int argc, char* argv[]) {
             json j;
             in >> j;
 
-            fs::path srcDir = "src";
+            fs::path srcDir = FsonDir / nameSrc;
 
             std::vector<std::string> srcFiles;  
             for (auto& entry : fs::recursive_directory_iterator(srcDir)) {
-                if (entry.is_regular_file() && entry.path().extension() == ".cpp") {
+                auto ext = entry.path().extension();
+                if (entry.is_regular_file() && ext == ".cpp" || entry.is_regular_file() && ext == ".c") {
                     srcFiles.push_back(entry.path().string());
                 }
             }

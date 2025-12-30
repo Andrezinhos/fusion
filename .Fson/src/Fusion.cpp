@@ -26,6 +26,10 @@ namespace fusion {
 
     Result<bool> NinjaBackend::writeRules(std::ofstream& out) {
         out << "rule cc\n"
+            << "    command = " << options_.cc << " -Iheaders -c $in -o $out\n"
+            << "    description = Compiling $out\n\n";
+        
+        out << "rule cxx\n"
             << "    command = " << options_.cxx << " -Iheaders -c $in -o $out\n"
             << "    description = Compiling $out\n\n";
         
@@ -58,7 +62,9 @@ namespace fusion {
         for (const auto& src : sources) {
             auto obj = objectPath(src, t.outputBuildDir).string();
             objs.push_back(obj);
-            out << "build " << obj << ": cc " << src.string() << "\n";
+
+            std::string rule = (src.extension() == ".c") ? "cc" : "cxx";
+            out << "build " << obj << ": " << rule << " " << src.string() << "\n";
         }
 
         fs::path exe = t.outputPath ? *t.outputPath : (t.outputBinDir / t.name);
