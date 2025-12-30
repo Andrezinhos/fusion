@@ -66,7 +66,6 @@ namespace fusion {
 #ifdef _WIN32
     exe+= ".exe";
 #endif
-
         out << "\nbuild " << exe.string() << ".new: link " << join(objs, " ") << "\n";
         out << "build " << exe.string() << ": final " << exe.string() << ".new\n";
         out << "default " << exe.string() << "\n\n";

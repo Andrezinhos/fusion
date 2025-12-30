@@ -4,7 +4,6 @@
 #include <iostream>
 
 namespace fusion {
-
     std::string NinjaBackend::join(const StrList& xs, const std::string& sep) {
         std::ostringstream oss;
         for (size_t i = 0; i < xs.size(); ++i) {
@@ -57,12 +56,12 @@ namespace fusion {
         std::vector<fs::path> sources = t.sources.empty() ? collectSources(".Fson/src") : t.sources;
 
         for (const auto& src : sources) {
-            auto obj = objectPath(src, t.outputDir).string();
+            auto obj = objectPath(src, t.outputBuildDir).string();
             objs.push_back(obj);
             out << "build " << obj << ": cc " << src.string() << "\n";
         }
 
-        fs::path exe = t.outputPath ? *t.outputPath : (t.outputDir / t.name);
+        fs::path exe = t.outputPath ? *t.outputPath : (t.outputBinDir / t.name);
 
         out << "\nbuild " << exe.string() << ".new: link " << join(objs, " ") << "\n";
         out << "build " << exe.string() << ": final " << exe.string() << ".new\n";

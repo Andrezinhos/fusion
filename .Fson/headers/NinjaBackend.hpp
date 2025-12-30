@@ -97,7 +97,8 @@ namespace fusion {
         std::vector<fs::path> sources;
         CompilerOptions comp;
         LinkerOptions link;
-        fs::path outputDir {"build"};
+        fs::path outputBuildDir {".Fson/build"};
+        fs::path outputBinDir {".Fson/bin"};
         std::optional<fs::path> outputPath; // caminho final opcional
     };
 
@@ -140,7 +141,7 @@ namespace fusion {
     // -------------------------
 
     struct NinjaOptions {
-        fs::path file {".Fson/build.ninja"};
+        fs::path file {"build.ninja"};
         std::string cc {"gcc"};
         std::string cxx {"g++"};
         std::string ar {"ar"};
