@@ -29,9 +29,9 @@ int main(int argc, char* argv[]) {
     std::string nameSrc;
     std::string nameHeaders;
     fs::path FsonDir = ".Fson";
-    
 
     if (argc > 1) { 
+        
         if (cmd == "create") {
             fs::create_directory(FsonDir);
 
@@ -45,6 +45,9 @@ int main(int argc, char* argv[]) {
             fs::create_directories(FsonDir / nameHeaders);
             fs::create_directory(FsonDir / "bin");
             fs::create_directory(FsonDir / "build");
+            fs::create_directory("bin");
+            fs::create_directory("headers");
+            fs::create_directory("src");
 
             std::vector<std::string> srcFiles;
             for (auto& entry : fs::recursive_directory_iterator(FsonDir / nameSrc)) {
@@ -77,12 +80,11 @@ int main(int argc, char* argv[]) {
             std::cout << "File " << *res.value << " generate\n";
         }
         else if (cmd == "update"){
-
             std::ifstream in(FsonDir / "project.json");
             json j;
             in >> j;
 
-            fs::path srcDir = FsonDir / nameSrc;
+            fs::path srcDir = FsonDir / ("src");
 
             std::vector<std::string> srcFiles;  
             for (auto& entry : fs::recursive_directory_iterator(srcDir)) {
@@ -110,8 +112,17 @@ int main(int argc, char* argv[]) {
             }
             std::cout << "Build Complete\n";
         }
+        else if(cmd == "help"){
+            std::cout << "Use: fusion <command>\n";
+            std::cout << "Avaible Commands:\n";
+            std::cout << " create - make the project structure folders\n";
+            std::cout << " build - generates build.ninja\n";
+            std::cout << " run - execute ninja\n";
+            std::cout << " update - updates the JSON for Ninja\n";
+            return 0;
+        }
         else if (cmd == "-v" || cmd == "--version"){
-            std::cout << "Fusion Build System v0.2.2 - SQC Tech";
+            std::cout << "Fusion Build System v0.3.1 - SQC Tech";
         } else {
             std::cerr << "Unknow command: " << cmd << "\n";
             return 1;

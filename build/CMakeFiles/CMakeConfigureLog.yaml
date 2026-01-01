@@ -48,13 +48,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/Windows/System32/ninja-build.com"
       - "C:/Windows/System32/ninja-build.exe"
@@ -136,7 +140,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -151,7 +158,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -197,13 +207,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/Windows/System32/cc.com"
       - "C:/Windows/System32/cc.exe"
@@ -357,7 +371,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -372,7 +389,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -419,7 +439,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -434,7 +457,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "message-v1"
     backtrace:
@@ -496,13 +522,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/ar.com"
     found: "C:/MinGW/bin/ar.exe"
@@ -527,7 +557,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -542,7 +575,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -582,13 +618,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/ranlib.com"
     found: "C:/MinGW/bin/ranlib.exe"
@@ -613,7 +653,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -628,7 +671,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -668,13 +714,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/strip.com"
     found: "C:/MinGW/bin/strip.exe"
@@ -699,7 +749,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -714,7 +767,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -754,13 +810,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/ld.com"
     found: "C:/MinGW/bin/ld.exe"
@@ -785,7 +845,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -800,7 +863,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -840,13 +906,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/nm.com"
     found: "C:/MinGW/bin/nm.exe"
@@ -871,7 +941,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -886,7 +959,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -926,13 +1002,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/objdump.com"
     found: "C:/MinGW/bin/objdump.exe"
@@ -957,7 +1037,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -972,7 +1055,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -1012,13 +1098,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/objcopy.com"
     found: "C:/MinGW/bin/objcopy.exe"
@@ -1043,7 +1133,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -1058,7 +1151,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -1098,13 +1194,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/readelf.com"
     found: "C:/MinGW/bin/readelf.exe"
@@ -1129,7 +1229,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -1144,7 +1247,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -1184,13 +1290,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/dlltool.com"
     found: "C:/MinGW/bin/dlltool.exe"
@@ -1215,7 +1325,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -1230,7 +1343,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -1270,13 +1386,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/addr2line.com"
     found: "C:/MinGW/bin/addr2line.exe"
@@ -1301,7 +1421,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -1316,7 +1439,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -1356,13 +1482,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/tapi.com"
       - "C:/MinGW/bin/tapi.exe"
@@ -1421,9 +1551,18 @@ events:
       - "C:/ProjectSQC/bin/tapi.com"
       - "C:/ProjectSQC/bin/tapi.exe"
       - "C:/ProjectSQC/bin/tapi"
-      - "C:/Fusion/bin/tapi.com"
-      - "C:/Fusion/bin/tapi.exe"
-      - "C:/Fusion/bin/tapi"
+      - "C:/Users/andre/fusion/bin/tapi.com"
+      - "C:/Users/andre/fusion/bin/tapi.exe"
+      - "C:/Users/andre/fusion/bin/tapi"
+      - "C:/Program Files/Go/bin/tapi.com"
+      - "C:/Program Files/Go/bin/tapi.exe"
+      - "C:/Program Files/Go/bin/tapi"
+      - "C:/GetKit/tapi.com"
+      - "C:/GetKit/tapi.exe"
+      - "C:/GetKit/tapi"
+      - "C:/clang/clang/bin/tapi.com"
+      - "C:/clang/clang/bin/tapi.exe"
+      - "C:/clang/clang/bin/tapi"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/tapi.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/tapi.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/tapi"
@@ -1442,6 +1581,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/tapi.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/tapi.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/tapi"
+      - "C:/Users/andre/go/bin/tapi.com"
+      - "C:/Users/andre/go/bin/tapi.exe"
+      - "C:/Users/andre/go/bin/tapi"
     found: false
     search_context:
       ENV{PATH}:
@@ -1464,7 +1606,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -1479,7 +1624,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -1522,13 +1670,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/gcc-ar-15.2.com"
       - "C:/MinGW/bin/gcc-ar-15.2.exe"
@@ -1587,9 +1739,18 @@ events:
       - "C:/ProjectSQC/bin/gcc-ar-15.2.com"
       - "C:/ProjectSQC/bin/gcc-ar-15.2.exe"
       - "C:/ProjectSQC/bin/gcc-ar-15.2"
-      - "C:/Fusion/bin/gcc-ar-15.2.com"
-      - "C:/Fusion/bin/gcc-ar-15.2.exe"
-      - "C:/Fusion/bin/gcc-ar-15.2"
+      - "C:/Users/andre/fusion/bin/gcc-ar-15.2.com"
+      - "C:/Users/andre/fusion/bin/gcc-ar-15.2.exe"
+      - "C:/Users/andre/fusion/bin/gcc-ar-15.2"
+      - "C:/Program Files/Go/bin/gcc-ar-15.2.com"
+      - "C:/Program Files/Go/bin/gcc-ar-15.2.exe"
+      - "C:/Program Files/Go/bin/gcc-ar-15.2"
+      - "C:/GetKit/gcc-ar-15.2.com"
+      - "C:/GetKit/gcc-ar-15.2.exe"
+      - "C:/GetKit/gcc-ar-15.2"
+      - "C:/clang/clang/bin/gcc-ar-15.2.com"
+      - "C:/clang/clang/bin/gcc-ar-15.2.exe"
+      - "C:/clang/clang/bin/gcc-ar-15.2"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar-15.2.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar-15.2.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar-15.2"
@@ -1608,6 +1769,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar-15.2.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar-15.2.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar-15.2"
+      - "C:/Users/andre/go/bin/gcc-ar-15.2.com"
+      - "C:/Users/andre/go/bin/gcc-ar-15.2.exe"
+      - "C:/Users/andre/go/bin/gcc-ar-15.2"
       - "C:/MinGW/bin/gcc-ar-15.com"
       - "C:/MinGW/bin/gcc-ar-15.exe"
       - "C:/MinGW/bin/gcc-ar-15"
@@ -1665,9 +1829,18 @@ events:
       - "C:/ProjectSQC/bin/gcc-ar-15.com"
       - "C:/ProjectSQC/bin/gcc-ar-15.exe"
       - "C:/ProjectSQC/bin/gcc-ar-15"
-      - "C:/Fusion/bin/gcc-ar-15.com"
-      - "C:/Fusion/bin/gcc-ar-15.exe"
-      - "C:/Fusion/bin/gcc-ar-15"
+      - "C:/Users/andre/fusion/bin/gcc-ar-15.com"
+      - "C:/Users/andre/fusion/bin/gcc-ar-15.exe"
+      - "C:/Users/andre/fusion/bin/gcc-ar-15"
+      - "C:/Program Files/Go/bin/gcc-ar-15.com"
+      - "C:/Program Files/Go/bin/gcc-ar-15.exe"
+      - "C:/Program Files/Go/bin/gcc-ar-15"
+      - "C:/GetKit/gcc-ar-15.com"
+      - "C:/GetKit/gcc-ar-15.exe"
+      - "C:/GetKit/gcc-ar-15"
+      - "C:/clang/clang/bin/gcc-ar-15.com"
+      - "C:/clang/clang/bin/gcc-ar-15.exe"
+      - "C:/clang/clang/bin/gcc-ar-15"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar-15.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar-15.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar-15"
@@ -1686,6 +1859,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar-15.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar-15.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar-15"
+      - "C:/Users/andre/go/bin/gcc-ar-15.com"
+      - "C:/Users/andre/go/bin/gcc-ar-15.exe"
+      - "C:/Users/andre/go/bin/gcc-ar-15"
       - "C:/MinGW/bin/gcc-ar15.com"
       - "C:/MinGW/bin/gcc-ar15.exe"
       - "C:/MinGW/bin/gcc-ar15"
@@ -1743,9 +1919,18 @@ events:
       - "C:/ProjectSQC/bin/gcc-ar15.com"
       - "C:/ProjectSQC/bin/gcc-ar15.exe"
       - "C:/ProjectSQC/bin/gcc-ar15"
-      - "C:/Fusion/bin/gcc-ar15.com"
-      - "C:/Fusion/bin/gcc-ar15.exe"
-      - "C:/Fusion/bin/gcc-ar15"
+      - "C:/Users/andre/fusion/bin/gcc-ar15.com"
+      - "C:/Users/andre/fusion/bin/gcc-ar15.exe"
+      - "C:/Users/andre/fusion/bin/gcc-ar15"
+      - "C:/Program Files/Go/bin/gcc-ar15.com"
+      - "C:/Program Files/Go/bin/gcc-ar15.exe"
+      - "C:/Program Files/Go/bin/gcc-ar15"
+      - "C:/GetKit/gcc-ar15.com"
+      - "C:/GetKit/gcc-ar15.exe"
+      - "C:/GetKit/gcc-ar15"
+      - "C:/clang/clang/bin/gcc-ar15.com"
+      - "C:/clang/clang/bin/gcc-ar15.exe"
+      - "C:/clang/clang/bin/gcc-ar15"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar15.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar15.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar15"
@@ -1764,6 +1949,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar15.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar15.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar15"
+      - "C:/Users/andre/go/bin/gcc-ar15.com"
+      - "C:/Users/andre/go/bin/gcc-ar15.exe"
+      - "C:/Users/andre/go/bin/gcc-ar15"
       - "C:/MinGW/bin/gcc-ar.com"
     found: "C:/MinGW/bin/gcc-ar.exe"
     search_context:
@@ -1787,7 +1975,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -1802,7 +1993,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -1845,13 +2039,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/gcc-ranlib-15.2.com"
       - "C:/MinGW/bin/gcc-ranlib-15.2.exe"
@@ -1910,9 +2108,18 @@ events:
       - "C:/ProjectSQC/bin/gcc-ranlib-15.2.com"
       - "C:/ProjectSQC/bin/gcc-ranlib-15.2.exe"
       - "C:/ProjectSQC/bin/gcc-ranlib-15.2"
-      - "C:/Fusion/bin/gcc-ranlib-15.2.com"
-      - "C:/Fusion/bin/gcc-ranlib-15.2.exe"
-      - "C:/Fusion/bin/gcc-ranlib-15.2"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib-15.2"
+      - "C:/Program Files/Go/bin/gcc-ranlib-15.2.com"
+      - "C:/Program Files/Go/bin/gcc-ranlib-15.2.exe"
+      - "C:/Program Files/Go/bin/gcc-ranlib-15.2"
+      - "C:/GetKit/gcc-ranlib-15.2.com"
+      - "C:/GetKit/gcc-ranlib-15.2.exe"
+      - "C:/GetKit/gcc-ranlib-15.2"
+      - "C:/clang/clang/bin/gcc-ranlib-15.2.com"
+      - "C:/clang/clang/bin/gcc-ranlib-15.2.exe"
+      - "C:/clang/clang/bin/gcc-ranlib-15.2"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-15.2.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-15.2.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-15.2"
@@ -1931,6 +2138,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib-15.2.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib-15.2.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib-15.2"
+      - "C:/Users/andre/go/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/andre/go/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/andre/go/bin/gcc-ranlib-15.2"
       - "C:/MinGW/bin/gcc-ranlib-15.com"
       - "C:/MinGW/bin/gcc-ranlib-15.exe"
       - "C:/MinGW/bin/gcc-ranlib-15"
@@ -1988,9 +2198,18 @@ events:
       - "C:/ProjectSQC/bin/gcc-ranlib-15.com"
       - "C:/ProjectSQC/bin/gcc-ranlib-15.exe"
       - "C:/ProjectSQC/bin/gcc-ranlib-15"
-      - "C:/Fusion/bin/gcc-ranlib-15.com"
-      - "C:/Fusion/bin/gcc-ranlib-15.exe"
-      - "C:/Fusion/bin/gcc-ranlib-15"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib-15.com"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib-15.exe"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib-15"
+      - "C:/Program Files/Go/bin/gcc-ranlib-15.com"
+      - "C:/Program Files/Go/bin/gcc-ranlib-15.exe"
+      - "C:/Program Files/Go/bin/gcc-ranlib-15"
+      - "C:/GetKit/gcc-ranlib-15.com"
+      - "C:/GetKit/gcc-ranlib-15.exe"
+      - "C:/GetKit/gcc-ranlib-15"
+      - "C:/clang/clang/bin/gcc-ranlib-15.com"
+      - "C:/clang/clang/bin/gcc-ranlib-15.exe"
+      - "C:/clang/clang/bin/gcc-ranlib-15"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-15.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-15.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-15"
@@ -2009,6 +2228,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib-15.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib-15.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib-15"
+      - "C:/Users/andre/go/bin/gcc-ranlib-15.com"
+      - "C:/Users/andre/go/bin/gcc-ranlib-15.exe"
+      - "C:/Users/andre/go/bin/gcc-ranlib-15"
       - "C:/MinGW/bin/gcc-ranlib15.com"
       - "C:/MinGW/bin/gcc-ranlib15.exe"
       - "C:/MinGW/bin/gcc-ranlib15"
@@ -2066,9 +2288,18 @@ events:
       - "C:/ProjectSQC/bin/gcc-ranlib15.com"
       - "C:/ProjectSQC/bin/gcc-ranlib15.exe"
       - "C:/ProjectSQC/bin/gcc-ranlib15"
-      - "C:/Fusion/bin/gcc-ranlib15.com"
-      - "C:/Fusion/bin/gcc-ranlib15.exe"
-      - "C:/Fusion/bin/gcc-ranlib15"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib15.com"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib15.exe"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib15"
+      - "C:/Program Files/Go/bin/gcc-ranlib15.com"
+      - "C:/Program Files/Go/bin/gcc-ranlib15.exe"
+      - "C:/Program Files/Go/bin/gcc-ranlib15"
+      - "C:/GetKit/gcc-ranlib15.com"
+      - "C:/GetKit/gcc-ranlib15.exe"
+      - "C:/GetKit/gcc-ranlib15"
+      - "C:/clang/clang/bin/gcc-ranlib15.com"
+      - "C:/clang/clang/bin/gcc-ranlib15.exe"
+      - "C:/clang/clang/bin/gcc-ranlib15"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib15.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib15.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib15"
@@ -2087,6 +2318,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib15.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib15.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib15"
+      - "C:/Users/andre/go/bin/gcc-ranlib15.com"
+      - "C:/Users/andre/go/bin/gcc-ranlib15.exe"
+      - "C:/Users/andre/go/bin/gcc-ranlib15"
       - "C:/MinGW/bin/gcc-ranlib.com"
     found: "C:/MinGW/bin/gcc-ranlib.exe"
     search_context:
@@ -2110,7 +2344,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -2125,7 +2362,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -2176,7 +2416,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -2191,7 +2434,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -2238,7 +2484,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -2253,7 +2502,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "message-v1"
     backtrace:
@@ -2318,13 +2570,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/gcc-ar-15.2.com"
       - "C:/MinGW/bin/gcc-ar-15.2.exe"
@@ -2383,9 +2639,18 @@ events:
       - "C:/ProjectSQC/bin/gcc-ar-15.2.com"
       - "C:/ProjectSQC/bin/gcc-ar-15.2.exe"
       - "C:/ProjectSQC/bin/gcc-ar-15.2"
-      - "C:/Fusion/bin/gcc-ar-15.2.com"
-      - "C:/Fusion/bin/gcc-ar-15.2.exe"
-      - "C:/Fusion/bin/gcc-ar-15.2"
+      - "C:/Users/andre/fusion/bin/gcc-ar-15.2.com"
+      - "C:/Users/andre/fusion/bin/gcc-ar-15.2.exe"
+      - "C:/Users/andre/fusion/bin/gcc-ar-15.2"
+      - "C:/Program Files/Go/bin/gcc-ar-15.2.com"
+      - "C:/Program Files/Go/bin/gcc-ar-15.2.exe"
+      - "C:/Program Files/Go/bin/gcc-ar-15.2"
+      - "C:/GetKit/gcc-ar-15.2.com"
+      - "C:/GetKit/gcc-ar-15.2.exe"
+      - "C:/GetKit/gcc-ar-15.2"
+      - "C:/clang/clang/bin/gcc-ar-15.2.com"
+      - "C:/clang/clang/bin/gcc-ar-15.2.exe"
+      - "C:/clang/clang/bin/gcc-ar-15.2"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar-15.2.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar-15.2.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar-15.2"
@@ -2404,6 +2669,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar-15.2.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar-15.2.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar-15.2"
+      - "C:/Users/andre/go/bin/gcc-ar-15.2.com"
+      - "C:/Users/andre/go/bin/gcc-ar-15.2.exe"
+      - "C:/Users/andre/go/bin/gcc-ar-15.2"
       - "C:/MinGW/bin/gcc-ar-15.com"
       - "C:/MinGW/bin/gcc-ar-15.exe"
       - "C:/MinGW/bin/gcc-ar-15"
@@ -2461,9 +2729,18 @@ events:
       - "C:/ProjectSQC/bin/gcc-ar-15.com"
       - "C:/ProjectSQC/bin/gcc-ar-15.exe"
       - "C:/ProjectSQC/bin/gcc-ar-15"
-      - "C:/Fusion/bin/gcc-ar-15.com"
-      - "C:/Fusion/bin/gcc-ar-15.exe"
-      - "C:/Fusion/bin/gcc-ar-15"
+      - "C:/Users/andre/fusion/bin/gcc-ar-15.com"
+      - "C:/Users/andre/fusion/bin/gcc-ar-15.exe"
+      - "C:/Users/andre/fusion/bin/gcc-ar-15"
+      - "C:/Program Files/Go/bin/gcc-ar-15.com"
+      - "C:/Program Files/Go/bin/gcc-ar-15.exe"
+      - "C:/Program Files/Go/bin/gcc-ar-15"
+      - "C:/GetKit/gcc-ar-15.com"
+      - "C:/GetKit/gcc-ar-15.exe"
+      - "C:/GetKit/gcc-ar-15"
+      - "C:/clang/clang/bin/gcc-ar-15.com"
+      - "C:/clang/clang/bin/gcc-ar-15.exe"
+      - "C:/clang/clang/bin/gcc-ar-15"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar-15.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar-15.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar-15"
@@ -2482,6 +2759,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar-15.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar-15.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar-15"
+      - "C:/Users/andre/go/bin/gcc-ar-15.com"
+      - "C:/Users/andre/go/bin/gcc-ar-15.exe"
+      - "C:/Users/andre/go/bin/gcc-ar-15"
       - "C:/MinGW/bin/gcc-ar15.com"
       - "C:/MinGW/bin/gcc-ar15.exe"
       - "C:/MinGW/bin/gcc-ar15"
@@ -2539,9 +2819,18 @@ events:
       - "C:/ProjectSQC/bin/gcc-ar15.com"
       - "C:/ProjectSQC/bin/gcc-ar15.exe"
       - "C:/ProjectSQC/bin/gcc-ar15"
-      - "C:/Fusion/bin/gcc-ar15.com"
-      - "C:/Fusion/bin/gcc-ar15.exe"
-      - "C:/Fusion/bin/gcc-ar15"
+      - "C:/Users/andre/fusion/bin/gcc-ar15.com"
+      - "C:/Users/andre/fusion/bin/gcc-ar15.exe"
+      - "C:/Users/andre/fusion/bin/gcc-ar15"
+      - "C:/Program Files/Go/bin/gcc-ar15.com"
+      - "C:/Program Files/Go/bin/gcc-ar15.exe"
+      - "C:/Program Files/Go/bin/gcc-ar15"
+      - "C:/GetKit/gcc-ar15.com"
+      - "C:/GetKit/gcc-ar15.exe"
+      - "C:/GetKit/gcc-ar15"
+      - "C:/clang/clang/bin/gcc-ar15.com"
+      - "C:/clang/clang/bin/gcc-ar15.exe"
+      - "C:/clang/clang/bin/gcc-ar15"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar15.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar15.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ar15"
@@ -2560,6 +2849,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar15.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar15.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ar15"
+      - "C:/Users/andre/go/bin/gcc-ar15.com"
+      - "C:/Users/andre/go/bin/gcc-ar15.exe"
+      - "C:/Users/andre/go/bin/gcc-ar15"
       - "C:/MinGW/bin/gcc-ar.com"
     found: "C:/MinGW/bin/gcc-ar.exe"
     search_context:
@@ -2583,7 +2875,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -2598,7 +2893,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -2641,13 +2939,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
     searched_directories:
       - "C:/MinGW/bin/gcc-ranlib-15.2.com"
       - "C:/MinGW/bin/gcc-ranlib-15.2.exe"
@@ -2706,9 +3008,18 @@ events:
       - "C:/ProjectSQC/bin/gcc-ranlib-15.2.com"
       - "C:/ProjectSQC/bin/gcc-ranlib-15.2.exe"
       - "C:/ProjectSQC/bin/gcc-ranlib-15.2"
-      - "C:/Fusion/bin/gcc-ranlib-15.2.com"
-      - "C:/Fusion/bin/gcc-ranlib-15.2.exe"
-      - "C:/Fusion/bin/gcc-ranlib-15.2"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib-15.2"
+      - "C:/Program Files/Go/bin/gcc-ranlib-15.2.com"
+      - "C:/Program Files/Go/bin/gcc-ranlib-15.2.exe"
+      - "C:/Program Files/Go/bin/gcc-ranlib-15.2"
+      - "C:/GetKit/gcc-ranlib-15.2.com"
+      - "C:/GetKit/gcc-ranlib-15.2.exe"
+      - "C:/GetKit/gcc-ranlib-15.2"
+      - "C:/clang/clang/bin/gcc-ranlib-15.2.com"
+      - "C:/clang/clang/bin/gcc-ranlib-15.2.exe"
+      - "C:/clang/clang/bin/gcc-ranlib-15.2"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-15.2.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-15.2.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-15.2"
@@ -2727,6 +3038,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib-15.2.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib-15.2.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib-15.2"
+      - "C:/Users/andre/go/bin/gcc-ranlib-15.2.com"
+      - "C:/Users/andre/go/bin/gcc-ranlib-15.2.exe"
+      - "C:/Users/andre/go/bin/gcc-ranlib-15.2"
       - "C:/MinGW/bin/gcc-ranlib-15.com"
       - "C:/MinGW/bin/gcc-ranlib-15.exe"
       - "C:/MinGW/bin/gcc-ranlib-15"
@@ -2784,9 +3098,18 @@ events:
       - "C:/ProjectSQC/bin/gcc-ranlib-15.com"
       - "C:/ProjectSQC/bin/gcc-ranlib-15.exe"
       - "C:/ProjectSQC/bin/gcc-ranlib-15"
-      - "C:/Fusion/bin/gcc-ranlib-15.com"
-      - "C:/Fusion/bin/gcc-ranlib-15.exe"
-      - "C:/Fusion/bin/gcc-ranlib-15"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib-15.com"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib-15.exe"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib-15"
+      - "C:/Program Files/Go/bin/gcc-ranlib-15.com"
+      - "C:/Program Files/Go/bin/gcc-ranlib-15.exe"
+      - "C:/Program Files/Go/bin/gcc-ranlib-15"
+      - "C:/GetKit/gcc-ranlib-15.com"
+      - "C:/GetKit/gcc-ranlib-15.exe"
+      - "C:/GetKit/gcc-ranlib-15"
+      - "C:/clang/clang/bin/gcc-ranlib-15.com"
+      - "C:/clang/clang/bin/gcc-ranlib-15.exe"
+      - "C:/clang/clang/bin/gcc-ranlib-15"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-15.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-15.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib-15"
@@ -2805,6 +3128,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib-15.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib-15.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib-15"
+      - "C:/Users/andre/go/bin/gcc-ranlib-15.com"
+      - "C:/Users/andre/go/bin/gcc-ranlib-15.exe"
+      - "C:/Users/andre/go/bin/gcc-ranlib-15"
       - "C:/MinGW/bin/gcc-ranlib15.com"
       - "C:/MinGW/bin/gcc-ranlib15.exe"
       - "C:/MinGW/bin/gcc-ranlib15"
@@ -2862,9 +3188,18 @@ events:
       - "C:/ProjectSQC/bin/gcc-ranlib15.com"
       - "C:/ProjectSQC/bin/gcc-ranlib15.exe"
       - "C:/ProjectSQC/bin/gcc-ranlib15"
-      - "C:/Fusion/bin/gcc-ranlib15.com"
-      - "C:/Fusion/bin/gcc-ranlib15.exe"
-      - "C:/Fusion/bin/gcc-ranlib15"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib15.com"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib15.exe"
+      - "C:/Users/andre/fusion/bin/gcc-ranlib15"
+      - "C:/Program Files/Go/bin/gcc-ranlib15.com"
+      - "C:/Program Files/Go/bin/gcc-ranlib15.exe"
+      - "C:/Program Files/Go/bin/gcc-ranlib15"
+      - "C:/GetKit/gcc-ranlib15.com"
+      - "C:/GetKit/gcc-ranlib15.exe"
+      - "C:/GetKit/gcc-ranlib15"
+      - "C:/clang/clang/bin/gcc-ranlib15.com"
+      - "C:/clang/clang/bin/gcc-ranlib15.exe"
+      - "C:/clang/clang/bin/gcc-ranlib15"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib15.com"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib15.exe"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/gcc-ranlib15"
@@ -2883,6 +3218,9 @@ events:
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib15.com"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib15.exe"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/gcc-ranlib15"
+      - "C:/Users/andre/go/bin/gcc-ranlib15.com"
+      - "C:/Users/andre/go/bin/gcc-ranlib15.exe"
+      - "C:/Users/andre/go/bin/gcc-ranlib15"
       - "C:/MinGW/bin/gcc-ranlib.com"
     found: "C:/MinGW/bin/gcc-ranlib.exe"
     search_context:
@@ -2906,7 +3244,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -2921,7 +3262,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
   -
     kind: "find-v1"
     backtrace:
@@ -2964,13 +3308,17 @@ events:
       - "C:/D/dmd2/windows/bin/"
       - "C:/Wasser/bin/"
       - "C:/ProjectSQC/bin/"
-      - "C:/Fusion/bin/"
+      - "C:/Users/andre/fusion/bin/"
+      - "C:/Program Files/Go/bin/"
+      - "C:/GetKit/"
+      - "C:/clang/clang/bin/"
       - "C:/Users/andre/AppData/Local/Programs/Python/Launcher/"
       - "C:/Users/andre/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Users/andre/AppData/Local/Programs/Microsoft VS Code/bin/"
       - "C:/msys64/clang64/bin/"
       - "C:/Users/andre/.dotnet/tools/"
       - "C:/Users/andre/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/andre/go/bin/"
       - "C:/Program Files/bin/"
       - "C:/Program Files/sbin/"
       - "C:/Program Files/"
@@ -3025,7 +3373,10 @@ events:
         - "C:\\D\\dmd2\\windows\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
         - "C:\\Users\\andre\\AppData\\Local\\Programs\\Python\\Launcher\\"
         - "C:\\Users\\andre\\AppData\\Local\\Microsoft\\WindowsApps"
         - "C:\\Users\\andre\\SDL2-2.28.5\\lib\\x64\\SDL2.dll"
@@ -3040,7 +3391,10 @@ events:
         - "C:\\Machete\\bin"
         - "C:\\Wasser\\bin"
         - "C:\\ProjectSQC\\bin"
-        - "C:\\Fusion\\bin"
+        - "C:\\Users\\andre\\fusion\\bin"
+        - "C:\\Users\\andre\\go\\bin"
+        - "C:\\GetKit"
+        - "C:\\clang\\clang\\bin"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Wasser"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "C:/Program Files"
@@ -3056,8 +3410,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-a29ki3"
-      binary: "C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-a29ki3"
+      source: "C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-vjbjtf"
+      binary: "C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-vjbjtf"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -3066,10 +3420,10 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-a29ki3'
+        Change Dir: 'C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-vjbjtf'
         
-        Run Build Command(s): C:/MinGW/bin/ninja.exe -v cmTC_cfa1e
-        [1/2] C:\\MinGW\\bin\\gcc.exe   -v -o CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj -c C:/MinGW/share/cmake-4.1/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): C:/MinGW/bin/ninja.exe -v cmTC_bc9ee
+        [1/2] C:\\MinGW\\bin\\gcc.exe   -v -o CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj -c C:/MinGW/share/cmake-4.1/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=C:\\MinGW\\bin\\gcc.exe
         OFFLOAD_TARGET_NAMES=nvptx-none
@@ -3078,8 +3432,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_cfa1e.dir/'
-         C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1.exe -quiet -v -iprefix C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/MinGW/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_cfa1e.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\andre\\AppData\\Local\\Temp\\ccPovwZ8.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_bc9ee.dir/'
+         C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1.exe -quiet -v -iprefix C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/MinGW/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_bc9ee.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\andre\\AppData\\Local\\Temp\\ccMFHBZ6.s
         GNU C23 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) version 15.2.0 (x86_64-w64-mingw32)
         	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
         
@@ -3098,13 +3452,13 @@ events:
          C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include
         End of search list.
         Compiler executable checksum: ca70cde86c34679ec4b1235eab217851
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_cfa1e.dir/'
-         C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj C:\\Users\\andre\\AppData\\Local\\Temp\\ccPovwZ8.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_bc9ee.dir/'
+         C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj C:\\Users\\andre\\AppData\\Local\\Temp\\ccMFHBZ6.s
         GNU assembler version 2.45 (x86_64-w64-mingw32) using BFD version (Binutils for MinGW-W64 x86_64, built by Brecht Sanders, r3) 2.45
         COMPILER_PATH=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/;C:/MinGW/bin/../libexec/gcc/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;C:/MinGW/bin/../lib/gcc/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;/mingw/lib/../lib/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../;/mingw/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.'
-        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\MinGW\\bin\\gcc.exe  -v -Wl,-v CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj -o cmTC_cfa1e.exe -Wl,--out-implib,libcmTC_cfa1e.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.'
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\MinGW\\bin\\gcc.exe  -v -Wl,-v CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj -o cmTC_bc9ee.exe -Wl,--out-implib,libcmTC_bc9ee.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
         Using built-in specs.
         COLLECT_GCC=C:\\MinGW\\bin\\gcc.exe
         COLLECT_LTO_WRAPPER=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe
@@ -3116,12 +3470,12 @@ events:
         gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 
         COMPILER_PATH=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/;C:/MinGW/bin/../libexec/gcc/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;C:/MinGW/bin/../lib/gcc/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;/mingw/lib/../lib/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../;/mingw/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_cfa1e.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_cfa1e.'
-         C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\ccUQidG4.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_cfa1e.exe C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/MinGW/bin/../lib/gcc -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -L/mingw/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -L/mingw/lib -v CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_cfa1e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_bc9ee.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_bc9ee.'
+         C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\cc16CWIT.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_bc9ee.exe C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/MinGW/bin/../lib/gcc -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -L/mingw/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -L/mingw/lib -v CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_bc9ee.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
         collect2 version 15.2.0
-        C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\ccUQidG4.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_cfa1e.exe C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/MinGW/bin/../lib/gcc -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -L/mingw/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -L/mingw/lib -v CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_cfa1e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
+        C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\cc16CWIT.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_bc9ee.exe C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/MinGW/bin/../lib/gcc -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -L/mingw/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -L/mingw/lib -v CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_bc9ee.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
         GNU ld (Binutils for MinGW-W64 x86_64, built by Brecht Sanders, r3) 2.45
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_cfa1e.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_cfa1e.'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_bc9ee.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_bc9ee.'
         
       exitCode: 0
   -
@@ -3156,10 +3510,10 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-a29ki3']
+        ignore line: [Change Dir: 'C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-vjbjtf']
         ignore line: []
-        ignore line: [Run Build Command(s): C:/MinGW/bin/ninja.exe -v cmTC_cfa1e]
-        ignore line: [[1/2] C:\\MinGW\\bin\\gcc.exe   -v -o CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj -c C:/MinGW/share/cmake-4.1/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): C:/MinGW/bin/ninja.exe -v cmTC_bc9ee]
+        ignore line: [[1/2] C:\\MinGW\\bin\\gcc.exe   -v -o CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj -c C:/MinGW/share/cmake-4.1/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:\\MinGW\\bin\\gcc.exe]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
@@ -3168,8 +3522,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh  built by Brecht Sanders  r3) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_cfa1e.dir/']
-        ignore line: [ C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1.exe -quiet -v -iprefix C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/MinGW/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_cfa1e.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\andre\\AppData\\Local\\Temp\\ccPovwZ8.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_bc9ee.dir/']
+        ignore line: [ C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1.exe -quiet -v -iprefix C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/MinGW/share/cmake-4.1/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_bc9ee.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\andre\\AppData\\Local\\Temp\\ccMFHBZ6.s]
         ignore line: [GNU C23 (MinGW-W64 x86_64-ucrt-posix-seh  built by Brecht Sanders  r3) version 15.2.0 (x86_64-w64-mingw32)]
         ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
         ignore line: []
@@ -3188,8 +3542,8 @@ events:
         ignore line: [ C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: ca70cde86c34679ec4b1235eab217851]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_cfa1e.dir/']
-        ignore line: [ C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj C:\\Users\\andre\\AppData\\Local\\Temp\\ccPovwZ8.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_bc9ee.dir/']
+        ignore line: [ C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj C:\\Users\\andre\\AppData\\Local\\Temp\\ccMFHBZ6.s]
         ignore line: [GNU assembler version 2.45 (x86_64-w64-mingw32) using BFD version (Binutils for MinGW-W64 x86_64  built by Brecht Sanders  r3) 2.45]
         ignore line: [COMPILER_PATH=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/]
         ignore line: [C:/MinGW/bin/../libexec/gcc/]
@@ -3202,8 +3556,8 @@ events:
         ignore line: [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
         ignore line: [/mingw/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.']
-        ignore line: [[2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\MinGW\\bin\\gcc.exe  -v -Wl -v CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj -o cmTC_cfa1e.exe -Wl --out-implib libcmTC_cfa1e.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.']
+        ignore line: [[2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\MinGW\\bin\\gcc.exe  -v -Wl -v CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj -o cmTC_bc9ee.exe -Wl --out-implib libcmTC_bc9ee.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:\\MinGW\\bin\\gcc.exe]
         ignore line: [COLLECT_LTO_WRAPPER=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe]
@@ -3224,13 +3578,13 @@ events:
         ignore line: [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
         ignore line: [/mingw/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_cfa1e.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_cfa1e.']
-        link line: [ C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\ccUQidG4.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_cfa1e.exe C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/MinGW/bin/../lib/gcc -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -L/mingw/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -L/mingw/lib -v CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_cfa1e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_bc9ee.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_bc9ee.']
+        link line: [ C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\cc16CWIT.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_eh -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_bc9ee.exe C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/MinGW/bin/../lib/gcc -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -L/mingw/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -L/mingw/lib -v CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_bc9ee.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lgcc_eh -lmingwex -lmsvcrt -lkernel32 C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
           arg [C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe] ==> ignore
           arg [-plugin] ==> ignore
           arg [C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll] ==> ignore
           arg [-plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe] ==> ignore
-          arg [-plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\ccUQidG4.res] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\cc16CWIT.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_eh] ==> ignore
@@ -3252,7 +3606,7 @@ events:
           arg [i386pep] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore
-          arg [cmTC_cfa1e.exe] ==> ignore
+          arg [cmTC_bc9ee.exe] ==> ignore
           arg [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> obj [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o]
           arg [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o] ==> obj [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o]
           arg [-LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0] ==> dir [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0]
@@ -3264,9 +3618,9 @@ events:
           arg [-LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..] ==> dir [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..]
           arg [-L/mingw/lib] ==> dir [/mingw/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_cfa1e.dir/CMakeCCompilerABI.c.obj] ==> ignore
+          arg [CMakeFiles/cmTC_bc9ee.dir/CMakeCCompilerABI.c.obj] ==> ignore
           arg [--out-implib] ==> ignore
-          arg [libcmTC_cfa1e.dll.a] ==> ignore
+          arg [libcmTC_bc9ee.dll.a] ==> ignore
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore
@@ -3350,8 +3704,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-o7dnih"
-      binary: "C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-o7dnih"
+      source: "C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-rdl2qy"
+      binary: "C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-rdl2qy"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -3361,10 +3715,10 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-o7dnih'
+        Change Dir: 'C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-rdl2qy'
         
-        Run Build Command(s): C:/MinGW/bin/ninja.exe -v cmTC_de0fe
-        [1/2] C:\\MinGW\\bin\\c++.exe   -v -o CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj -c C:/MinGW/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): C:/MinGW/bin/ninja.exe -v cmTC_ba78e
+        [1/2] C:\\MinGW\\bin\\c++.exe   -v -o CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj -c C:/MinGW/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=C:\\MinGW\\bin\\c++.exe
         OFFLOAD_TARGET_NAMES=nvptx-none
@@ -3373,8 +3727,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_de0fe.dir/'
-         C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/MinGW/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_de0fe.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\andre\\AppData\\Local\\Temp\\ccdly64d.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ba78e.dir/'
+         C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/MinGW/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_ba78e.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\andre\\AppData\\Local\\Temp\\ccQJaegC.s
         GNU C++17 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) version 15.2.0 (x86_64-w64-mingw32)
         	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
         
@@ -3399,13 +3753,13 @@ events:
          C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include
         End of search list.
         Compiler executable checksum: fab19ce240fdc8cb44132d0f6268a841
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_de0fe.dir/'
-         C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\andre\\AppData\\Local\\Temp\\ccdly64d.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ba78e.dir/'
+         C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\andre\\AppData\\Local\\Temp\\ccQJaegC.s
         GNU assembler version 2.45 (x86_64-w64-mingw32) using BFD version (Binutils for MinGW-W64 x86_64, built by Brecht Sanders, r3) 2.45
         COMPILER_PATH=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/;C:/MinGW/bin/../libexec/gcc/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;C:/MinGW/bin/../lib/gcc/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;/mingw/lib/../lib/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../;/mingw/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.'
-        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\MinGW\\bin\\c++.exe  -v -Wl,-v CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_de0fe.exe -Wl,--out-implib,libcmTC_de0fe.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\MinGW\\bin\\c++.exe  -v -Wl,-v CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_ba78e.exe -Wl,--out-implib,libcmTC_ba78e.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
         Using built-in specs.
         COLLECT_GCC=C:\\MinGW\\bin\\c++.exe
         COLLECT_LTO_WRAPPER=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe
@@ -3417,12 +3771,12 @@ events:
         gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 
         COMPILER_PATH=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/;C:/MinGW/bin/../libexec/gcc/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;C:/MinGW/bin/../lib/gcc/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;/mingw/lib/../lib/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/;C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../;/mingw/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_de0fe.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_de0fe.'
-         C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\ccTyltTd.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_de0fe.exe C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/MinGW/bin/../lib/gcc -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -L/mingw/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -L/mingw/lib -v CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_de0fe.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ba78e.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ba78e.'
+         C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\ccYdKq2b.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_ba78e.exe C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/MinGW/bin/../lib/gcc -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -L/mingw/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -L/mingw/lib -v CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_ba78e.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
         collect2 version 15.2.0
-        C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\ccTyltTd.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_de0fe.exe C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/MinGW/bin/../lib/gcc -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -L/mingw/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -L/mingw/lib -v CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_de0fe.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
+        C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\ccYdKq2b.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_ba78e.exe C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/MinGW/bin/../lib/gcc -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -L/mingw/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -L/mingw/lib -v CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_ba78e.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
         GNU ld (Binutils for MinGW-W64 x86_64, built by Brecht Sanders, r3) 2.45
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_de0fe.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_de0fe.'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ba78e.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ba78e.'
         
       exitCode: 0
   -
@@ -3463,10 +3817,10 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-o7dnih']
+        ignore line: [Change Dir: 'C:/Users/andre/fusion/build/CMakeFiles/CMakeScratch/TryCompile-rdl2qy']
         ignore line: []
-        ignore line: [Run Build Command(s): C:/MinGW/bin/ninja.exe -v cmTC_de0fe]
-        ignore line: [[1/2] C:\\MinGW\\bin\\c++.exe   -v -o CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj -c C:/MinGW/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): C:/MinGW/bin/ninja.exe -v cmTC_ba78e]
+        ignore line: [[1/2] C:\\MinGW\\bin\\c++.exe   -v -o CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj -c C:/MinGW/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:\\MinGW\\bin\\c++.exe]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
@@ -3475,8 +3829,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 15.2.0 (MinGW-W64 x86_64-ucrt-posix-seh  built by Brecht Sanders  r3) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_de0fe.dir/']
-        ignore line: [ C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/MinGW/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_de0fe.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\andre\\AppData\\Local\\Temp\\ccdly64d.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ba78e.dir/']
+        ignore line: [ C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -D_REENTRANT C:/MinGW/share/cmake-4.1/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_ba78e.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\andre\\AppData\\Local\\Temp\\ccQJaegC.s]
         ignore line: [GNU C++17 (MinGW-W64 x86_64-ucrt-posix-seh  built by Brecht Sanders  r3) version 15.2.0 (x86_64-w64-mingw32)]
         ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
         ignore line: []
@@ -3501,8 +3855,8 @@ events:
         ignore line: [ C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: fab19ce240fdc8cb44132d0f6268a841]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_de0fe.dir/']
-        ignore line: [ C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\andre\\AppData\\Local\\Temp\\ccdly64d.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ba78e.dir/']
+        ignore line: [ C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\andre\\AppData\\Local\\Temp\\ccQJaegC.s]
         ignore line: [GNU assembler version 2.45 (x86_64-w64-mingw32) using BFD version (Binutils for MinGW-W64 x86_64  built by Brecht Sanders  r3) 2.45]
         ignore line: [COMPILER_PATH=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/]
         ignore line: [C:/MinGW/bin/../libexec/gcc/]
@@ -3515,8 +3869,8 @@ events:
         ignore line: [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
         ignore line: [/mingw/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [[2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\MinGW\\bin\\c++.exe  -v -Wl -v CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_de0fe.exe -Wl --out-implib libcmTC_de0fe.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\MinGW\\bin\\c++.exe  -v -Wl -v CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_ba78e.exe -Wl --out-implib libcmTC_ba78e.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:\\MinGW\\bin\\c++.exe]
         ignore line: [COLLECT_LTO_WRAPPER=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe]
@@ -3537,13 +3891,13 @@ events:
         ignore line: [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
         ignore line: [/mingw/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_de0fe.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_de0fe.']
-        link line: [ C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\ccTyltTd.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_de0fe.exe C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/MinGW/bin/../lib/gcc -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -L/mingw/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -L/mingw/lib -v CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_de0fe.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ba78e.exe' '-foffload-options=-l_GCC_stdc++' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ba78e.']
+        link line: [ C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe -plugin C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll -plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\ccYdKq2b.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep -Bdynamic -o cmTC_ba78e.exe C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/MinGW/bin/../lib/gcc -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -L/mingw/lib/../lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib -LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -L/mingw/lib -v CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_ba78e.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
           arg [C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe] ==> ignore
           arg [-plugin] ==> ignore
           arg [C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/liblto_plugin.dll] ==> ignore
           arg [-plugin-opt=C:/MinGW/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe] ==> ignore
-          arg [-plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\ccTyltTd.res] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\andre\\AppData\\Local\\Temp\\ccYdKq2b.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
@@ -3565,7 +3919,7 @@ events:
           arg [i386pep] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore
-          arg [cmTC_de0fe.exe] ==> ignore
+          arg [cmTC_ba78e.exe] ==> ignore
           arg [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> obj [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o]
           arg [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o] ==> obj [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o]
           arg [-LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0] ==> dir [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0]
@@ -3577,9 +3931,9 @@ events:
           arg [-LC:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..] ==> dir [C:/MinGW/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..]
           arg [-L/mingw/lib] ==> dir [/mingw/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_de0fe.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
+          arg [CMakeFiles/cmTC_ba78e.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
           arg [--out-implib] ==> ignore
-          arg [libcmTC_de0fe.dll.a] ==> ignore
+          arg [libcmTC_ba78e.dll.a] ==> ignore
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore

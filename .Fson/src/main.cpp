@@ -47,7 +47,8 @@ int main(int argc, char* argv[]) {
 
             std::vector<std::string> srcFiles;
             for (auto& entry : fs::recursive_directory_iterator(nameSrc)) {
-                if (entry.is_regular_file() && entry.path().extension() == ".cpp") {
+                auto ext = entry.path().extension();
+                if (entry.is_regular_file() && ext == ".cpp" || entry.is_regular_file() && ext == ".c") {
                     srcFiles.push_back(entry.path().string());
                 }
             }
@@ -55,6 +56,7 @@ int main(int argc, char* argv[]) {
             json j; 
             j["name"] = "fusion"; 
             j["sources"] = srcFiles;
+            j["cflags_c"] = "-std=c11 -Wall -O2";
             j["cflags"] = "-std=c++17 -Wall -O2"; 
             j["ldflags"] = "";
             std::ofstream f(FsonDir / "project.json");
@@ -76,7 +78,8 @@ int main(int argc, char* argv[]) {
         else if (cmd == "update"){
             std::vector<std::string> srcFiles;
             for (auto& entry : fs::recursive_directory_iterator(nameSrc)) {
-                if (entry.is_regular_file() && entry.path().extension() == ".cpp") {
+                auto ext = entry.path().extension();
+                if (entry.is_regular_file() && ext == ".cpp" || entry.is_regular_file() && ext == ".c") {
                     srcFiles.push_back(entry.path().string());
                 }
             }
@@ -84,6 +87,7 @@ int main(int argc, char* argv[]) {
             json j; 
             j["name"] = "fusion"; 
             j["sources"] = srcFiles;
+            j["cflags_c"] = "-std=c11 -Wall -O2";
             j["cflags"] = "-std=c++17 -Wall -O2"; 
             j["ldflags"] = "";
             std::ofstream f(FsonDir / "project.json");
